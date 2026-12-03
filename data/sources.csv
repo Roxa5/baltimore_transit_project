@@ -1,0 +1,4 @@
+source_id,description,link,retrieved,method
+S1,MDOT MTA Light Rail static GTFS feed,https://feeds.mta.maryland.gov/gtfs/light-rail,11/26/2026,"Downloaded zip. Used trips, stop_times, and stops files. Edge minutes are scheduled time differences between consecutive stops on sampled weekday trips."
+S2,MDOT MTA Metro Subway static GTFS feed,https://feeds.mta.maryland.gov/gtfs/metro,11/26/2026,"Same method as S1, using one sampled weekday trip per direction."
+S3,Google Maps walking directions,https://maps.google.com,11/27/2026,Estimated walking time between station pairs. Each route was checked on the map.

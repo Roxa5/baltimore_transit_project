@@ -1,0 +1,101 @@
+direction,from_id,from_name,to_id,to_name,minutes,link_key,mode,weight_type,trip_id,from_station,to_station,station_link_key,source_id
+0,7640,Camden Station / Camden Yards (Northbound),7641,Convention Center (Northbound),2,7640|7641,light_rail,published (scheduled),3891480,Camden Station / Camden Yards,Convention Center,Camden Station / Camden Yards|Convention Center,S1
+0,7641,Convention Center (Northbound),7642,Baltimore Arena (University Center) (Northbound),2.4,7641|7642,light_rail,published (scheduled),3891480,Convention Center,Baltimore Arena (University Center),Baltimore Arena (University Center)|Convention Center,S1
+0,7642,Baltimore Arena (University Center) (Northbound),7643,Lexington Market (Northbound),2.6,7642|7643,light_rail,published (scheduled),3891480,Baltimore Arena (University Center),Lexington Market,Baltimore Arena (University Center)|Lexington Market,S1
+0,7643,Lexington Market (Northbound),7644,Mt. Vernon (Centre Street) (Northbound),3,7643|7644,light_rail,published (scheduled),3891480,Lexington Market,Mt. Vernon (Centre Street),Lexington Market|Mt. Vernon (Centre Street),S1
+0,7644,Mt. Vernon (Centre Street) (Northbound),7645,Cultural Center / State Center (Northbound),3,7644|7645,light_rail,published (scheduled),3891480,Mt. Vernon (Centre Street),Cultural Center / State Center,Cultural Center / State Center|Mt. Vernon (Centre Street),S1
+0,7645,Cultural Center / State Center (Northbound),7646,Mt. Royal / MICA (Northbound),2,7645|7646,light_rail,published (scheduled),3891480,Cultural Center / State Center,Mt. Royal / MICA,Cultural Center / State Center|Mt. Royal / MICA,S1
+0,7646,Mt. Royal / MICA (Northbound),7647,Penn Station (Northbound),1,7646|7647,light_rail,published (scheduled),3891480,Mt. Royal / MICA,Penn Station,Mt. Royal / MICA|Penn Station,S1
+0,7625,Glen Burnie (Cromwell) (Northbound),7626,Ferndale (Northbound),2,7625|7626,light_rail,published (scheduled),3891488,Glen Burnie (Cromwell),Ferndale,Ferndale|Glen Burnie (Cromwell),S1
+0,7626,Ferndale (Northbound),7630,Linthicum (Northbound),3,7626|7630,light_rail,published (scheduled),3891488,Ferndale,Linthicum,Ferndale|Linthicum,S1
+0,7630,Linthicum (Northbound),7631,North Linthicum (Northbound),3,7630|7631,light_rail,published (scheduled),3891488,Linthicum,North Linthicum,Linthicum|North Linthicum,S1
+0,7631,North Linthicum (Northbound),7632,Nursery Road (Northbound),2,7631|7632,light_rail,published (scheduled),3891488,North Linthicum,Nursery Road,North Linthicum|Nursery Road,S1
+0,7632,Nursery Road (Northbound),7634,Baltimore Highlands (Northbound),2,7632|7634,light_rail,published (scheduled),3891488,Nursery Road,Baltimore Highlands,Baltimore Highlands|Nursery Road,S1
+0,7634,Baltimore Highlands (Northbound),7635,Patapsco (Northbound),2,7634|7635,light_rail,published (scheduled),3891488,Baltimore Highlands,Patapsco,Baltimore Highlands|Patapsco,S1
+0,7635,Patapsco (Northbound),7637,Cherry Hill (Northbound),2,7635|7637,light_rail,published (scheduled),3891488,Patapsco,Cherry Hill,Cherry Hill|Patapsco,S1
+0,7637,Cherry Hill (Northbound),7638,Westport (Northbound),2,7637|7638,light_rail,published (scheduled),3891488,Cherry Hill,Westport,Cherry Hill|Westport,S1
+0,7638,Westport (Northbound),7639,Hamburg Street (Northbound),3,7638|7639,light_rail,published (scheduled),3891488,Westport,Hamburg Street,Hamburg Street|Westport,S1
+0,7639,Hamburg Street (Northbound),7640,Camden Station / Camden Yards (Northbound),2,7639|7640,light_rail,published (scheduled),3891488,Hamburg Street,Camden Station / Camden Yards,Camden Station / Camden Yards|Hamburg Street,S1
+0,7646,Mt. Royal / MICA (Northbound),7648,North Avenue (Northbound),2,7646|7648,light_rail,published (scheduled),3891488,Mt. Royal / MICA,North Avenue,Mt. Royal / MICA|North Avenue,S1
+0,7648,North Avenue (Northbound),7649,MTA Light Rail Division,1,7648|7649,light_rail,published (scheduled),3891488,North Avenue,MTA Light Rail Division,MTA Light Rail Division|North Avenue,S1
+0,7649,MTA Light Rail Division,7650,Woodberry (Northbound),3,7649|7650,light_rail,published (scheduled),3891488,MTA Light Rail Division,Woodberry,MTA Light Rail Division|Woodberry,S1
+0,7650,Woodberry (Northbound),7651,Cold Spring Lane (Northbound),2,7650|7651,light_rail,published (scheduled),3891488,Woodberry,Cold Spring Lane,Cold Spring Lane|Woodberry,S1
+0,7651,Cold Spring Lane (Northbound),7652,Mt. Washington (Northbound),4,7651|7652,light_rail,published (scheduled),3891488,Cold Spring Lane,Mt. Washington,Cold Spring Lane|Mt. Washington,S1
+0,7652,Mt. Washington (Northbound),7654,Falls Road (Northbound),1,7652|7654,light_rail,published (scheduled),3891488,Mt. Washington,Falls Road,Falls Road|Mt. Washington,S1
+0,7654,Falls Road (Northbound),7655,Lutherville (Northbound),7,7654|7655,light_rail,published (scheduled),3891488,Falls Road,Lutherville,Falls Road|Lutherville,S1
+0,7655,Lutherville (Northbound),7656,Timonium (Northbound),2,7655|7656,light_rail,published (scheduled),3891488,Lutherville,Timonium,Lutherville|Timonium,S1
+0,7656,Timonium (Northbound),7657,Fairgrounds (Northbound),2,7656|7657,light_rail,published (scheduled),3891488,Timonium,Fairgrounds,Fairgrounds|Timonium,S1
+0,7627,BWI Airport (Northbound),7628,BWI Business District (Northbound),3,7627|7628,light_rail,published (scheduled),3891490,BWI Airport,BWI Business District,BWI Airport|BWI Business District,S1
+0,7628,BWI Business District (Northbound),7630,Linthicum (Northbound),5,7628|7630,light_rail,published (scheduled),3891490,BWI Business District,Linthicum,BWI Business District|Linthicum,S1
+0,7657,Fairgrounds (Northbound),7658,Warren Road (Northbound),5,7657|7658,light_rail,published (scheduled),3891505,Fairgrounds,Warren Road,Fairgrounds|Warren Road,S1
+0,7658,Warren Road (Northbound),7659,Gilroy Road (Northbound),3,7658|7659,light_rail,published (scheduled),3891505,Warren Road,Gilroy Road,Gilroy Road|Warren Road,S1
+0,7659,Gilroy Road (Northbound),7660,McCormick Road (Northbound),2,7659|7660,light_rail,published (scheduled),3891505,Gilroy Road,McCormick Road,Gilroy Road|McCormick Road,S1
+0,7660,McCormick Road (Northbound),7661,Pepper Road (Northbound),3,7660|7661,light_rail,published (scheduled),3891505,McCormick Road,Pepper Road,McCormick Road|Pepper Road,S1
+0,7661,Pepper Road (Northbound),7662,Hunt Valley (Northbound),2,7661|7662,light_rail,published (scheduled),3891505,Pepper Road,Hunt Valley,Hunt Valley|Pepper Road,S1
+1,7668,Fairgrounds (Southbound),7669,Timonium (Southbound),2,7668|7669,light_rail,published (scheduled),3891606,Fairgrounds,Timonium,Fairgrounds|Timonium,S1
+1,7669,Timonium (Southbound),7670,Lutherville (Southbound),1,7669|7670,light_rail,published (scheduled),3891606,Timonium,Lutherville,Lutherville|Timonium,S1
+1,7670,Lutherville (Southbound),7671,Falls Road (Southbound),7,7670|7671,light_rail,published (scheduled),3891606,Lutherville,Falls Road,Falls Road|Lutherville,S1
+1,7671,Falls Road (Southbound),7673,Mt. Washington (Southbound),2,7671|7673,light_rail,published (scheduled),3891606,Falls Road,Mt. Washington,Falls Road|Mt. Washington,S1
+1,7673,Mt. Washington (Southbound),7674,Cold Spring Lane (Southbound),4,7673|7674,light_rail,published (scheduled),3891606,Mt. Washington,Cold Spring Lane,Cold Spring Lane|Mt. Washington,S1
+1,7674,Cold Spring Lane (Southbound),7675,Woodberry (Southbound),2,7674|7675,light_rail,published (scheduled),3891606,Cold Spring Lane,Woodberry,Cold Spring Lane|Woodberry,S1
+1,7675,Woodberry (Southbound),7649,MTA Light Rail Division,3,7649|7675,light_rail,published (scheduled),3891606,Woodberry,MTA Light Rail Division,MTA Light Rail Division|Woodberry,S1
+1,7649,MTA Light Rail Division,7676,North Avenue (Southbound),1,7649|7676,light_rail,published (scheduled),3891606,MTA Light Rail Division,North Avenue,MTA Light Rail Division|North Avenue,S1
+1,7676,North Avenue (Southbound),7678,Mt. Royal / MICA (Southbound),2,7676|7678,light_rail,published (scheduled),3891606,North Avenue,Mt. Royal / MICA,Mt. Royal / MICA|North Avenue,S1
+1,7678,Mt. Royal / MICA (Southbound),7679,Cultural Center / State Center (Southbound),2,7678|7679,light_rail,published (scheduled),3891606,Mt. Royal / MICA,Cultural Center / State Center,Cultural Center / State Center|Mt. Royal / MICA,S1
+1,7679,Cultural Center / State Center (Southbound),7680,Mt. Vernon (Centre Street) (Southbound),3,7679|7680,light_rail,published (scheduled),3891606,Cultural Center / State Center,Mt. Vernon (Centre Street),Cultural Center / State Center|Mt. Vernon (Centre Street),S1
+1,7680,Mt. Vernon (Centre Street) (Southbound),7681,Lexington Market (Southbound),3,7680|7681,light_rail,published (scheduled),3891606,Mt. Vernon (Centre Street),Lexington Market,Lexington Market|Mt. Vernon (Centre Street),S1
+1,7681,Lexington Market (Southbound),7682,Baltimore Arena (University Center) (Southbound),3,7681|7682,light_rail,published (scheduled),3891606,Lexington Market,Baltimore Arena (University Center),Baltimore Arena (University Center)|Lexington Market,S1
+1,7682,Baltimore Arena (University Center) (Southbound),7683,Convention Center (Southbound),2,7682|7683,light_rail,published (scheduled),3891606,Baltimore Arena (University Center),Convention Center,Baltimore Arena (University Center)|Convention Center,S1
+1,7683,Convention Center (Southbound),7684,Camden Station / Camden Yards (Southbound),2,7683|7684,light_rail,published (scheduled),3891606,Convention Center,Camden Station / Camden Yards,Camden Station / Camden Yards|Convention Center,S1
+1,7684,Camden Station / Camden Yards (Southbound),7685,Hamburg Street (Southbound),2,7684|7685,light_rail,published (scheduled),3891606,Camden Station / Camden Yards,Hamburg Street,Camden Station / Camden Yards|Hamburg Street,S1
+1,7685,Hamburg Street (Southbound),7686,Westport (Southbound),2,7685|7686,light_rail,published (scheduled),3891606,Hamburg Street,Westport,Hamburg Street|Westport,S1
+1,7686,Westport (Southbound),7687,Cherry Hill (Southbound),2,7686|7687,light_rail,published (scheduled),3891606,Westport,Cherry Hill,Cherry Hill|Westport,S1
+1,7687,Cherry Hill (Southbound),7689,Patapsco (Southbound),2,7687|7689,light_rail,published (scheduled),3891606,Cherry Hill,Patapsco,Cherry Hill|Patapsco,S1
+1,7689,Patapsco (Southbound),7690,Baltimore Highlands (Southbound),2,7689|7690,light_rail,published (scheduled),3891606,Patapsco,Baltimore Highlands,Baltimore Highlands|Patapsco,S1
+1,7690,Baltimore Highlands (Southbound),7692,Nursery Road (Southbound),3,7690|7692,light_rail,published (scheduled),3891606,Baltimore Highlands,Nursery Road,Baltimore Highlands|Nursery Road,S1
+1,7692,Nursery Road (Southbound),7693,North Linthicum (Southbound),2,7692|7693,light_rail,published (scheduled),3891606,Nursery Road,North Linthicum,North Linthicum|Nursery Road,S1
+1,7693,North Linthicum (Southbound),7694,Linthicum (Southbound),4,7693|7694,light_rail,published (scheduled),3891606,North Linthicum,Linthicum,Linthicum|North Linthicum,S1
+1,7694,Linthicum (Southbound),7698,Ferndale (Southbound),4,7694|7698,light_rail,published (scheduled),3891606,Linthicum,Ferndale,Ferndale|Linthicum,S1
+1,7698,Ferndale (Southbound),7699,Glen Burnie (Cromwell) (Southbound),1,7698|7699,light_rail,published (scheduled),3891606,Ferndale,Glen Burnie (Cromwell),Ferndale|Glen Burnie (Cromwell),S1
+1,7663,Hunt Valley (Southbound),7664,Pepper Road (Southbound),2,7663|7664,light_rail,published (scheduled),3891607,Hunt Valley,Pepper Road,Hunt Valley|Pepper Road,S1
+1,7664,Pepper Road (Southbound),7665,McCormick Road (Southbound),3,7664|7665,light_rail,published (scheduled),3891607,Pepper Road,McCormick Road,McCormick Road|Pepper Road,S1
+1,7665,McCormick Road (Southbound),7666,Gilroy Road (Southbound),2,7665|7666,light_rail,published (scheduled),3891607,McCormick Road,Gilroy Road,Gilroy Road|McCormick Road,S1
+1,7666,Gilroy Road (Southbound),7667,Warren Road (Southbound),2,7666|7667,light_rail,published (scheduled),3891607,Gilroy Road,Warren Road,Gilroy Road|Warren Road,S1
+1,7667,Warren Road (Southbound),7668,Fairgrounds (Southbound),5,7667|7668,light_rail,published (scheduled),3891607,Warren Road,Fairgrounds,Fairgrounds|Warren Road,S1
+1,7694,Linthicum (Southbound),7696,BWI Business District (Southbound),5,7694|7696,light_rail,published (scheduled),3891613,Linthicum,BWI Business District,BWI Business District|Linthicum,S1
+1,7696,BWI Business District (Southbound),7697,BWI Airport (Southbound),3,7696|7697,light_rail,published (scheduled),3891613,BWI Business District,BWI Airport,BWI Airport|BWI Business District,S1
+1,7677,Penn Station (Southbound),7678,Mt. Royal / MICA (Southbound),2,7677|7678,light_rail,published (scheduled),3891630,Penn Station,Mt. Royal / MICA,Mt. Royal / MICA|Penn Station,S1
+0,7500,OWINGS MILLS STATION (METRO),10906,OLD COURT STATION (METRO) sb,4,7500|10906,metro,published (scheduled),weekday_2,OWINGS MILLS STATION (METRO),OLD COURT STATION (METRO),OLD COURT STATION (METRO)|OWINGS MILLS STATION (METRO),S2
+0,10906,OLD COURT STATION (METRO) sb,11422,MILFORD MILL STATION (METRO) sb,3,10906|11422,metro,published (scheduled),weekday_2,OLD COURT STATION (METRO),MILFORD MILL STATION (METRO),MILFORD MILL STATION (METRO)|OLD COURT STATION (METRO),S2
+0,11422,MILFORD MILL STATION (METRO) sb,4819,REISTERSTOWN PLAZA STATION (METRO) sb,2,4819|11422,metro,published (scheduled),weekday_2,MILFORD MILL STATION (METRO),REISTERSTOWN PLAZA STATION (METRO),MILFORD MILL STATION (METRO)|REISTERSTOWN PLAZA STATION (METRO),S2
+0,4819,REISTERSTOWN PLAZA STATION (METRO) sb,10419,ROGERS AVE STATION (METRO) sb,2,4819|10419,metro,published (scheduled),weekday_2,REISTERSTOWN PLAZA STATION (METRO),ROGERS AVE STATION (METRO),REISTERSTOWN PLAZA STATION (METRO)|ROGERS AVE STATION (METRO),S2
+0,10419,ROGERS AVE STATION (METRO) sb,5585,WEST COLD SPRING STATION (METRO),2,5585|10419,metro,published (scheduled),weekday_2,ROGERS AVE STATION (METRO),WEST COLD SPRING STATION (METRO),ROGERS AVE STATION (METRO)|WEST COLD SPRING STATION (METRO),S2
+0,5585,WEST COLD SPRING STATION (METRO),7503,MONDAWMIN STATION (METRO) sb,4,5585|7503,metro,published (scheduled),weekday_2,WEST COLD SPRING STATION (METRO),MONDAWMIN STATION (METRO),MONDAWMIN STATION (METRO)|WEST COLD SPRING STATION (METRO),S2
+0,7503,MONDAWMIN STATION (METRO) sb,7504,PENN NORTH STATION (METRO) sb,2,7503|7504,metro,published (scheduled),weekday_2,MONDAWMIN STATION (METRO),PENN NORTH STATION (METRO),MONDAWMIN STATION (METRO)|PENN NORTH STATION (METRO),S2
+0,7504,PENN NORTH STATION (METRO) sb,7505,UPTON STATION (METRO) sb,2,7504|7505,metro,published (scheduled),weekday_2,PENN NORTH STATION (METRO),UPTON STATION (METRO),PENN NORTH STATION (METRO)|UPTON STATION (METRO),S2
+0,7505,UPTON STATION (METRO) sb,7506,STATE CENTER (METRO) sb,2,7505|7506,metro,published (scheduled),weekday_2,UPTON STATION (METRO),STATE CENTER (METRO),STATE CENTER (METRO)|UPTON STATION (METRO),S2
+0,7506,STATE CENTER (METRO) sb,7507,LEXINGTON MARKET (METRO) sb,1,7506|7507,metro,published (scheduled),weekday_2,STATE CENTER (METRO),LEXINGTON MARKET (METRO),LEXINGTON MARKET (METRO)|STATE CENTER (METRO),S2
+0,7507,LEXINGTON MARKET (METRO) sb,7508,CHARLES CENTER (METRO) sb,2,7507|7508,metro,published (scheduled),weekday_2,LEXINGTON MARKET (METRO),CHARLES CENTER (METRO),CHARLES CENTER (METRO)|LEXINGTON MARKET (METRO),S2
+0,7508,CHARLES CENTER (METRO) sb,7509,SHOT TOWER STATION (METRO) sb,2,7508|7509,metro,published (scheduled),weekday_2,CHARLES CENTER (METRO),SHOT TOWER STATION (METRO),CHARLES CENTER (METRO)|SHOT TOWER STATION (METRO),S2
+0,7509,SHOT TOWER STATION (METRO) sb,7510,JOHNS HOPKINS STATION (METRO),2,7509|7510,metro,published (scheduled),weekday_2,SHOT TOWER STATION (METRO),JOHNS HOPKINS STATION (METRO),JOHNS HOPKINS STATION (METRO)|SHOT TOWER STATION (METRO),S2
+1,7510,JOHNS HOPKINS STATION (METRO),7511,SHOT TOWER STATION (METRO) nb,2,7510|7511,metro,published (scheduled),weekday_3,JOHNS HOPKINS STATION (METRO),SHOT TOWER STATION (METRO),JOHNS HOPKINS STATION (METRO)|SHOT TOWER STATION (METRO),S2
+1,7511,SHOT TOWER STATION (METRO) nb,7512,CHARLES CENTER (METRO) nb,2,7511|7512,metro,published (scheduled),weekday_3,SHOT TOWER STATION (METRO),CHARLES CENTER (METRO),CHARLES CENTER (METRO)|SHOT TOWER STATION (METRO),S2
+1,7512,CHARLES CENTER (METRO) nb,7513,LEXINGTON MARKET (METRO) nb,1,7512|7513,metro,published (scheduled),weekday_3,CHARLES CENTER (METRO),LEXINGTON MARKET (METRO),CHARLES CENTER (METRO)|LEXINGTON MARKET (METRO),S2
+1,7513,LEXINGTON MARKET (METRO) nb,7514,STATE CENTER (METRO) nb,2,7513|7514,metro,published (scheduled),weekday_3,LEXINGTON MARKET (METRO),STATE CENTER (METRO),LEXINGTON MARKET (METRO)|STATE CENTER (METRO),S2
+1,7514,STATE CENTER (METRO) nb,7515,UPTON STATION (METRO) nb,2,7514|7515,metro,published (scheduled),weekday_3,STATE CENTER (METRO),UPTON STATION (METRO),STATE CENTER (METRO)|UPTON STATION (METRO),S2
+1,7515,UPTON STATION (METRO) nb,7516,PENN NORTH STATION (METRO) nb,1,7515|7516,metro,published (scheduled),weekday_3,UPTON STATION (METRO),PENN NORTH STATION (METRO),PENN NORTH STATION (METRO)|UPTON STATION (METRO),S2
+1,7516,PENN NORTH STATION (METRO) nb,7517,MONDAWMIN STATION (METRO) nb,2,7516|7517,metro,published (scheduled),weekday_3,PENN NORTH STATION (METRO),MONDAWMIN STATION (METRO),MONDAWMIN STATION (METRO)|PENN NORTH STATION (METRO),S2
+1,7517,MONDAWMIN STATION (METRO) nb,5584,WEST COLD SPRING STATION (METRO),3,5584|7517,metro,published (scheduled),weekday_3,MONDAWMIN STATION (METRO),WEST COLD SPRING STATION (METRO),MONDAWMIN STATION (METRO)|WEST COLD SPRING STATION (METRO),S2
+1,5584,WEST COLD SPRING STATION (METRO),10420,ROGERS AVE STATION (METRO) nb,2,5584|10420,metro,published (scheduled),weekday_3,WEST COLD SPRING STATION (METRO),ROGERS AVE STATION (METRO),ROGERS AVE STATION (METRO)|WEST COLD SPRING STATION (METRO),S2
+1,10420,ROGERS AVE STATION (METRO) nb,7519,REISTERSTOWN PLAZA STATION (METRO) nb,2,7519|10420,metro,published (scheduled),weekday_3,ROGERS AVE STATION (METRO),REISTERSTOWN PLAZA STATION (METRO),REISTERSTOWN PLAZA STATION (METRO)|ROGERS AVE STATION (METRO),S2
+1,7519,REISTERSTOWN PLAZA STATION (METRO) nb,7520,MILFORD MILL STATION (METRO) nb,2,7519|7520,metro,published (scheduled),weekday_3,REISTERSTOWN PLAZA STATION (METRO),MILFORD MILL STATION (METRO),MILFORD MILL STATION (METRO)|REISTERSTOWN PLAZA STATION (METRO),S2
+1,7520,MILFORD MILL STATION (METRO) nb,7522,OLD COURT STATION (METRO) nb,3,7520|7522,metro,published (scheduled),weekday_3,MILFORD MILL STATION (METRO),OLD COURT STATION (METRO),MILFORD MILL STATION (METRO)|OLD COURT STATION (METRO),S2
+1,7522,OLD COURT STATION (METRO) nb,7500,OWINGS MILLS STATION (METRO),5,7500|7522,metro,published (scheduled),weekday_3,OLD COURT STATION (METRO),OWINGS MILLS STATION (METRO),OLD COURT STATION (METRO)|OWINGS MILLS STATION (METRO),S2
+,,,,,2,,walk,estimated,,LEXINGTON MARKET (METRO),Lexington Market,Lexington Market|LEXINGTON MARKET (METRO),S3
+,,,,,2,,walk,estimated,,Lexington Market,LEXINGTON MARKET (METRO),Lexington Market|LEXINGTON MARKET (METRO),S3
+,,,,,5,,walk,estimated,,CHARLES CENTER (METRO),Baltimore Arena (University Center),Baltimore Arena (University Center)|CHARLES CENTER (METRO),S3
+,,,,,5,,walk,estimated,,Baltimore Arena (University Center),CHARLES CENTER (METRO),Baltimore Arena (University Center)|CHARLES CENTER (METRO),S3
+,,,,,5,,walk,estimated,,LEXINGTON MARKET (METRO),Baltimore Arena (University Center),Baltimore Arena (University Center)|LEXINGTON MARKET (METRO),S3
+,,,,,5,,walk,estimated,,Baltimore Arena (University Center),LEXINGTON MARKET (METRO),Baltimore Arena (University Center)|LEXINGTON MARKET (METRO),S3
+,,,,,12,,walk,estimated,,STATE CENTER (METRO),Mt. Vernon (Centre Street),Mt. Vernon (Centre Street)|STATE CENTER (METRO),S3
+,,,,,12,,walk,estimated,,Mt. Vernon (Centre Street),STATE CENTER (METRO),Mt. Vernon (Centre Street)|STATE CENTER (METRO),S3

@@ -1,0 +1,49 @@
+vertex_id,name,mode,source_id,lat,lon
+V01,Camden Station / Camden Yards,light_rail,S1,39.283703,-76.619408
+V02,Convention Center,light_rail,S1,39.28616,-76.619354
+V03,Baltimore Arena (University Center),light_rail,S1,39.289085,-76.619431
+V04,Lexington Market,light_rail,S1,39.292568,-76.619576
+V05,Mt. Vernon (Centre Street),light_rail,S1,39.297176,-76.619934
+V06,Cultural Center / State Center,light_rail,S1,39.304092,-76.620445
+V07,Mt. Royal / MICA,light_rail,S1,39.307747,-76.619858
+V08,Glen Burnie (Cromwell),light_rail,S1,39.172428,-76.633255
+V09,Ferndale,light_rail,S1,39.184059,-76.640282
+V10,Linthicum,light_rail,S1,39.202633,-76.655106
+V11,North Linthicum,light_rail,S1,39.21463,-76.645798
+V12,Nursery Road,light_rail,S1,39.221882,-76.641197
+V13,Baltimore Highlands,light_rail,S1,39.235443,-76.632729
+V14,Patapsco,light_rail,S1,39.242317,-76.629791
+V15,Cherry Hill,light_rail,S1,39.256367,-76.634827
+V16,Westport,light_rail,S1,39.262131,-76.631889
+V17,Hamburg Street,light_rail,S1,39.279297,-76.619682
+V18,North Avenue,light_rail,S1,39.312244,-76.622726
+V19,MTA Light Rail Division,light_rail,S1,39.315395,-76.625885
+V20,Woodberry,light_rail,S1,39.331551,-76.643478
+V21,Cold Spring Lane,light_rail,S1,39.34446,-76.647934
+V22,Mt. Washington,light_rail,S1,39.368793,-76.652374
+V23,Falls Road,light_rail,S1,39.37682,-76.649323
+V24,Lutherville,light_rail,S1,39.429317,-76.627159
+V25,Timonium,light_rail,S1,39.434219,-76.628204
+V26,BWI Airport,light_rail,S1,39.183155,-76.67009
+V27,BWI Business District,light_rail,S1,39.191368,-76.672707
+V28,Fairgrounds,light_rail,S1,39.448906,-76.635056
+V29,Warren Road,light_rail,S1,39.475979,-76.654198
+V30,Gilroy Road,light_rail,S1,39.482506,-76.661591
+V31,McCormick Road,light_rail,S1,39.489628,-76.658493
+V32,Pepper Road,light_rail,S1,39.492168,-76.655678
+V33,Hunt Valley,light_rail,S1,39.496227,-76.653755
+V34,Penn Station,light_rail,S1,39.307791,-76.616141
+V35,OWINGS MILLS STATION (METRO),metro,S2,39.40737188,-76.77988509
+V36,OLD COURT STATION (METRO),metro,S2,39.371586,-76.744827
+V37,MILFORD MILL STATION (METRO),metro,S2,39.360239,-76.720787
+V38,REISTERSTOWN PLAZA STATION (METRO),metro,S2,39.352283,-76.705383
+V39,ROGERS AVE STATION (METRO),metro,S2,39.345171,-76.692547
+V40,WEST COLD SPRING STATION (METRO),metro,S2,39.336675,-76.673012
+V41,MONDAWMIN STATION (METRO),metro,S2,39.318323,-76.653595
+V42,PENN NORTH STATION (METRO),metro,S2,39.310792,-76.643398
+V43,UPTON STATION (METRO),metro,S2,39.304754,-76.636118
+V44,STATE CENTER (METRO),metro,S2,39.301157,-76.622734
+V45,LEXINGTON MARKET (METRO),metro,S2,39.292228,-76.621099
+V46,CHARLES CENTER (METRO),metro,S2,39.289456,-76.61476
+V47,SHOT TOWER STATION (METRO),metro,S2,39.290029,-76.604697
+V48,JOHNS HOPKINS STATION (METRO),metro,S2,39.296583,-76.594166
