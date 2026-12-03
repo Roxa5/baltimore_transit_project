@@ -153,6 +153,41 @@ def test_adding_arc_never_hurts():
         for s in graph:
             assert after[s] <= before[s], f"seed {seed}, station {s}"
 
+def test_scaling_scales_distances():
+    for seed in range(25):
+        graph = random_graph(seed)
+        before, _ = dijkstra(graph, "S0")
+
+        k = 2 + seed % 4
+        scaled = {
+            u: [(v, w * k, mode) for (v, w, mode) in arcs]
+            for u, arcs in graph.items()
+        }
+
+        after, _ = dijkstra(scaled, "S0")
+        for s in graph:
+            assert after[s] == k * before[s], f"seed {seed}, k {k}, station {s}"
+
+def test_removing_arc_never_helps():
+    for seed in range(25):
+        graph = random_graph(seed)
+        before, _ = dijkstra(graph, "S0")
+
+        with_arcs = sorted(u for u in graph if graph[u])
+        if not with_arcs:
+            continue
+
+        rng = random.Random(seed + 2000)
+        u = rng.choice(with_arcs)
+        index = rng.randrange(len(graph[u]))
+
+        smaller = {x: list(arcs) for x, arcs in graph.items()}
+        del smaller[u][index]
+
+        after, _ = dijkstra(smaller, "S0")
+        for s in graph:
+            assert after[s] >= before[s], f"seed {seed}, station {s}"
+
 # NEW TESTS GO ABOVE THIS LINE
 
 
@@ -165,4 +200,6 @@ if __name__ == "__main__":
     test_random_graphs_vs_oracle()
     test_random_cuts()
     test_adding_arc_never_hurts()
+    test_scaling_scales_distances()
+    test_removing_arc_never_helps()
     print("all tests passed")
