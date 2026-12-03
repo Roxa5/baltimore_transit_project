@@ -1,8 +1,26 @@
 import math
+import random
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from algorithms import (dijkstra, get_path, undirected_projection,
+                        find_bridges_and_articulation, count_components,
+                        without_link, without_station)
+from oracle import brute_force_shortest
+
+def random_graph(seed):
+    rng = random.Random(seed)
+    n = rng.randint(4, 7)
+    names = [f"S{i}" for i in range(n)]
+    graph = {name: [] for name in names}
+    for u in names:
+        for v in names:
+            if u != v and rng.random() < 0.3:
+                graph[u].append((v, rng.randint(0, 9), "t"))
+    return graph
+
 
 
 from algorithms import dijkstra, get_path
@@ -72,6 +90,49 @@ def test_tie_break():
     dist, parent = dijkstra(graph, "A")
     assert dist["D"] == 3
     assert get_path(parent, "A", "D") == ["A", "B", "D"]
+
+def test_oracle_agrees():
+    graph = {
+        "A": [("B", 4, "t"), ("C", 1, "t")],
+        "B": [("D", 1, "t")],
+        "C": [("B", 2, "t"), ("D", 5, "t")],
+        "D": [],
+        "E": [],
+    }
+    dist, parent = dijkstra(graph, "A")
+    for goal in graph:
+        assert dist[goal] == brute_force_shortest(graph, "A", goal)
+
+def test_random_cuts():
+    for seed in range(25):
+        graph = random_graph(seed)
+        proj = undirected_projection(graph)
+        bridges, arts = find_bridges_and_articulation(proj)
+        base = count_components(proj)
+
+        # normalize in case bridges are stored as frozensets or unordered pairs
+        bridge_set = {tuple(sorted(b)) for b in bridges}
+
+        links = sorted({(u, v) for u in proj for v in proj[u] if u < v})
+        for (u, v) in links:
+            is_cut = count_components(without_link(proj, u, v)) > base
+            assert is_cut == ((u, v) in bridge_set), \
+                f"seed {seed}: link ({u}, {v}) cut={is_cut}, in bridges={(u, v) in bridge_set}"
+
+        for w in sorted(proj):
+            is_cut = count_components(without_station(proj, w)) > base
+            assert is_cut == (w in arts), \
+                f"seed {seed}: station {w} cut={is_cut}, in arts={w in arts}"
+
+def test_random_graphs_vs_oracle():
+    for seed in range(50):
+        graph = random_graph(seed)
+        dist, parent = dijkstra(graph, "S0")
+        for goal in graph:
+            expected = brute_force_shortest(graph, "S0", goal)
+            assert dist[goal] == expected, \
+                f"seed {seed}: S0 -> {goal} dijkstra={dist[goal]}, oracle={expected}"
+                            
 # NEW TESTS GO ABOVE THIS LINE
 
 
@@ -79,4 +140,8 @@ if __name__ == "__main__":
     test_cheaper_detour()
     test_unreachable_station()
     test_zero_weight_arc()
+    test_tie_break()
+    test_oracle_agrees()
+    test_random_graphs_vs_oracle()
+    test_random_cuts()
     print("all tests passed")
