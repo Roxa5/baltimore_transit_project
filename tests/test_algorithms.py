@@ -132,7 +132,27 @@ def test_random_graphs_vs_oracle():
             expected = brute_force_shortest(graph, "S0", goal)
             assert dist[goal] == expected, \
                 f"seed {seed}: S0 -> {goal} dijkstra={dist[goal]}, oracle={expected}"
-                            
+
+def test_adding_arc_never_hurts():
+    for seed in range(25):
+        graph = random_graph(seed)
+        before, _ = dijkstra(graph, "S0")
+
+        bigger = {u: list(arcs) for u, arcs in graph.items()}
+
+        rng = random.Random(seed + 1000)
+        names = sorted(graph)
+        u = rng.choice(names)
+        v = rng.choice(names)
+        while v == u:
+            v = rng.choice(names)
+        weight = rng.randint(0, 9)
+        bigger[u].append((v, weight, "t"))
+
+        after, _ = dijkstra(bigger, "S0")
+        for s in graph:
+            assert after[s] <= before[s], f"seed {seed}, station {s}"
+
 # NEW TESTS GO ABOVE THIS LINE
 
 
@@ -144,4 +164,5 @@ if __name__ == "__main__":
     test_oracle_agrees()
     test_random_graphs_vs_oracle()
     test_random_cuts()
+    test_adding_arc_never_hurts()
     print("all tests passed")
