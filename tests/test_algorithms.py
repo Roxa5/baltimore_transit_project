@@ -188,6 +188,44 @@ def test_removing_arc_never_helps():
         for s in graph:
             assert after[s] >= before[s], f"seed {seed}, station {s}"
 
+def test_bridges_tiny():
+    graph = {
+        "A": ["B"],
+        "B": ["A", "C", "D"],
+        "C": ["B", "D"],
+        "D": ["B", "C", "E"],
+        "E": ["D"],
+    }
+    result = find_bridges_and_articulation(graph)
+    assert result == ([('A', 'B'), ('D', 'E')], ['B', 'D'])
+
+def test_projection_collapses_parallel_and_loops():
+    messy = {
+        "A": [("B", 3, "bus"), ("B", 5, "rail"), ("A", 1, "walk")],
+        "B": [("A", 3, "bus")],
+        "C": [("B", 2, "bus")],
+    }
+    result = undirected_projection(messy)
+    assert result == {'A': ['B'], 'B': ['A', 'C'], 'C': ['B']}
+
+def test_negative_weight_rejected():
+    graph = {"A": [("B", -1, "t")], "B": []}
+    try:
+        dijkstra(graph, "A")
+    except ValueError:
+        pass
+    else:
+        assert False, "negative weight was not rejected"
+
+def test_bridges_disconnected():
+    # two separate pieces: A-B, and C-D-E
+    proj = {"A": ["B"], "B": ["A"],
+            "C": ["D"], "D": ["C", "E"], "E": ["D"]}
+    bridges, arts = find_bridges_and_articulation(proj)
+    # every edge is a bridge (no cycles); D is the only cut vertex
+    assert sorted(tuple(sorted(b)) for b in bridges) == [('A', 'B'), ('C', 'D'), ('D', 'E')]
+    assert sorted(arts) == ['D']
+    
 # NEW TESTS GO ABOVE THIS LINE
 
 
@@ -202,4 +240,8 @@ if __name__ == "__main__":
     test_adding_arc_never_hurts()
     test_scaling_scales_distances()
     test_removing_arc_never_helps()
+    test_bridges_tiny()
+    test_projection_collapses_parallel_and_loops()
+    test_negative_weight_rejected()
+    test_bridges_disconnected()
     print("all tests passed")

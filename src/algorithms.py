@@ -81,6 +81,19 @@ def get_path(parent, start, goal):
     path.append(start)
     path.reverse()
     return path
+def get_path(parent, start, goal):
+    if goal == start:
+        return [start]
+    if goal not in parent:
+        return None
+    path = [goal]
+    current = goal
+    while current != start:
+        current = parent[current]
+        path.append(current)
+    path.reverse()
+    return path
+
 
 def undirected_projection(adj):
     undirected_adj = {}
