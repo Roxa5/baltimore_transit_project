@@ -98,8 +98,26 @@ articulation points found: 40
 links where the two methods disagree: 0 (want 0)
 stations where the two methods disagree: 0 (want 0)
 
-Question 1 (stays on one line): Camden Station to BWI Airport. 27 minutes, and you've hand-checked the total.
+1. Close the Camden Station - Hamburg Street link (a bridge)  pieces (undirected view): 2
+  newly unreachable ordered pairs: 864 of 2256
+  no pair got slower
 
-Question 2 (forced mode switch): Hunt Valley  to Johns Hopkins Station, and confirm in routes.py that it's a real route. It also sets up the next step, since a trip with a mode change is what the transfer limit applies to.
+2. Close the Mt. Royal / MICA station (an articulation point)
+  pieces (undirected view): 3
+  newly unreachable ordered pairs: 988 of 2162
+  no pair got slower
 
-Question 3 (fewest stops differs from fastest): Camden Station to Owings Mills, with the 13-hop and 14-hop routes.
+3. Close the Lexington Market walking link (not a bridge)
+  pieces (undirected view): 1
+  newly unreachable ordered pairs: 0 of 2256
+  slower but still reachable: 697 pairs, average +4.0 min, worst +6.0 min
+
+4. Close Mt. Royal -> Penn Station in one direction only
+  pieces (undirected view): 1
+  newly unreachable ordered pairs: 47 of 2256
+  no pair got slower
+
+5. Add 10 minutes to Camden Station - Convention Center
+  pieces (undirected view): 1
+  newly unreachable ordered pairs: 0 of 2256
+  slower but still reachable: 910 pairs, average +10.0 min, worst +10.0 min
