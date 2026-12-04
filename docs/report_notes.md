@@ -97,3 +97,9 @@ articulation points found: 40
    SHOT TOWER STATION (METRO)
 links where the two methods disagree: 0 (want 0)
 stations where the two methods disagree: 0 (want 0)
+
+Question 1 (stays on one line): Camden Station to BWI Airport. 27 minutes, and you've hand-checked the total.
+
+Question 2 (forced mode switch): Hunt Valley  to Johns Hopkins Station, and confirm in routes.py that it's a real route. It also sets up the next step, since a trip with a mode change is what the transfer limit applies to.
+
+Question 3 (fewest stops differs from fastest): Camden Station to Owings Mills, with the 13-hop and 14-hop routes.

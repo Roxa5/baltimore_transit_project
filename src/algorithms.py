@@ -66,6 +66,49 @@ def dijkstra(adj, start):
 
     return dist, parent
 
+def dijkstra_limited(adj, start, max_transfers):
+    dist = {(start, 0): 0}
+    parent = {}
+    heap = [(0, start, 0)]     # (minutes so far, station, transfers used)
+
+    while heap:
+        current_dist, current, transfers = heapq.heappop(heap)
+
+        if (current, transfers) in dist and current_dist > dist[(current, transfers)]:
+            continue
+
+        for neighbor, weight, mode in adj.get(current, []):
+            if weight < 0:
+                raise ValueError("Negative weight detected, Dijkstra's algorithm cannot handle this.")
+            new_dist = current_dist + weight
+            new_transfers = transfers + (1 if mode == 'walk' else 0)
+
+            if new_transfers <= max_transfers:
+                if (neighbor, new_transfers) not in dist or new_dist < dist[(neighbor, new_transfers)]:
+                    dist[(neighbor, new_transfers)] = new_dist
+                    parent[(neighbor, new_transfers)] = (current, transfers)
+                    heapq.heappush(heap, (new_dist, neighbor, new_transfers))
+
+    return dist, parent
+
+def get_path_limited(parent, dist, start, goal):
+    if goal == start:
+        return [start]
+
+    end_states = [s for s in dist if s[0] == goal]
+    if not end_states:
+        return None
+    state = min(end_states, key=lambda s: dist[s])
+
+    path = [goal]
+
+    while state != (start, 0):
+        state = parent[state]
+        path.append(state[0])
+
+    path.reverse()
+    return path
+
 def get_path(parent, start, goal):
     if start == goal:
         return [start]
