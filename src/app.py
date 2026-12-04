@@ -98,7 +98,7 @@ class TransitApp:
         for box in (self.start, self.goal, self.station):
             selected = box.get()
             box.configure(values=labels)
-            box.set(selected if selected in labels else (labels[0] if labels else ""))
+            box.set(selected if selected in labels else "")
         self.arcs = [(a, i) for a in sorted(self.graph) for i in range(len(self.graph[a]))]
         names = []
         for a, i in self.arcs:
@@ -147,8 +147,10 @@ class TransitApp:
         self.status.configure(text=f"{len(self.graph)} stations, {len(self.bridges)} bridges, "
                                    f"{len(self.cuts)} articulation stations")
         message = "Choose an origin and destination."
-        if self.graph:
-            start, goal = [box.get().split("  ", 1)[0] for box in (self.start, self.goal)]
+        start, goal = [box.get().split("  ", 1)[0] for box in (self.start, self.goal)]
+        if not self.graph:
+            message = "No stations remain. Reset the network to continue."
+        elif start in self.graph and goal in self.graph:
             method = self.method.get()
             try:
                 limit = int(self.limit.get()) if method == METHODS[1] else 0
