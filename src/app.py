@@ -160,12 +160,10 @@ class TransitApp:
                 path, cost, order = route(self.graph, start, goal, method, limit)
                 self.path = path or []
                 message = "No route found." if not path else (
-                    f"{method} route  •  {cost:g} minutes
-" + " → ".join(map(self.label, path))
+                    f"{method} route  •  {cost:g} minutes\n" + " → ".join(map(self.label, path))
                 )
                 if order:
-                    message += "
-Visit order: " + ", ".join(order)
+                    message += "\nVisit order: " + ", ".join(order)
         self.output.configure(state="normal")
         self.output.delete("1.0", "end")
         self.output.insert("1.0", message)
