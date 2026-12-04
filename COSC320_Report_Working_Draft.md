@@ -3,7 +3,7 @@
 COSC 320 · Fall 2026 · Morgan State University  
 Team and authors: [Enter names]  
 Repository: [Enter instructor-assigned repository]  
-Evidence snapshot: 8c2a40f
+Evidence snapshot: 16a7b39
 
 ## 1. Scope and data (about one page)
 
@@ -54,18 +54,24 @@ Run each intervention on a fresh copy of the baseline graph. Record the number o
 
 One existing spot check raised the airport-bound route to 32 minutes after adding five minutes. Removing BWI Business District made that airport route unreachable in the edited graph. The full network-wide measures in the table still need to be run and recorded.
 
-For timing sensitivity, compare the scheduled baseline against two explicitly labeled assumptions, such as an additional 3 or 6 minutes per walking transfer. Justify the assumptions and state that the added delay is applied once per walking connection. For disruption magnitude, start from the unmodified baseline each time and compare a 2, 5, and 10 minute increase on the same airport-bound arc. Keep other weights fixed. For each comparison record the path, travel time, difference from baseline, and any change in reachability. Use the app for individual routes and the existing loader and Dijkstra functions for network-wide counts.
+The team’s `src/experiments.py` script compares 2,256 ordered station pairs against the baseline. Each timing scenario changes one factor at a time. The following results were reproduced from the repository.
 
-| Run | Changed arc or timing rule | Weak components | Reachable pairs | Newly unreachable | Route-time change |
-| --- | --- | ---: | ---: | ---: | --- |
-| Baseline | Original CSVs | 1 | [Measure] | 0 | 0 |
-| [Scenario] | [Exact edit] | [Measure] | [Measure] | [Measure] | [Measure] |
+| Scenario | Pairs with longer trips | Largest increase |
+| --- | ---: | ---: |
+| Walking times multiplied by 1.5 | 952 | 2.50 min |
+| Rail times multiplied by 1.10 | 2,251 | 8.00 min |
+| Four minutes added per walking transfer | 952 | 4.00 min |
+| Camden–Convention Center delay of 5 minutes | 910 | 5.00 min |
+| Camden–Convention Center delay of 10 minutes | 910 | 10.00 min |
+| Camden–Convention Center delay of 20 minutes | 910 | 20.00 min |
 
-**Team to complete:** Run the chosen scenarios, save the results with the code version and assumptions, and explain which conclusions hold across scenarios. These are deterministic comparisons.
+The airport route remained at 27 minutes under all three Camden–Convention Center delays. The Camden–Owings Mills trip increased from 33 minutes to 38, 43, and 53 minutes. Under the separate scenario that reduced walking times by 20%, Camden–Owings Mills switched to a different route and took 32.4 minutes, down from 33.0. These are deterministic model comparisons.
+
+**Team to complete:** Explain why each timing and disruption magnitude was chosen. Run and document the closure interventions above and distinguish conclusions that hold across scenarios from those that depend on an assumption. Keep the scenario definitions and execution commands alongside the results.
 
 ## 6. Reproduction and limitations (about half a page)
 
-From the project root, run `python src/stats.py`, `python tests/test_algorithms.py`, `python src/routes.py`, `python src/constrained_routes.py`, and `python src/try_real_bridges.py`. The draft submission package includes logs and a JSON manifest. Run `python src/app.py` on a computer with Tkinter and a desktop display.
+From the project root, run `python src/stats.py`, `python tests/test_algorithms.py`, `python src/routes.py`, `python src/constrained_routes.py`, `python src/try_real_bridges.py`, and `python src/experiments.py` (from the repository root). The draft submission package includes logs and a JSON manifest. Run `python src/app.py` on a computer with Tkinter and a desktop display.
 
 The results depend on the selected routes, sampled schedules, transfer estimates, and study boundary. The baseline does not include waiting or service interruptions. A bridge in the projection describes a structural dependency in this dataset. It does not imply that the actual transit system has no other travel options.
 
