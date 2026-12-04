@@ -6,4 +6,4 @@
 - Repository maintenance: added Python bytecode ignore rules (8b75750).
 - Interactive app: committed the AI-assisted interface and follow-up fixes (db9182e, 98bb3c2, c724fef). The interface uses the team’s existing graph algorithms.
 
-Student review and signature: ____________________
+Student review and signature: ___Lotenna_________________
