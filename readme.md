@@ -28,3 +28,10 @@ Run `python src/try_limited.py`. With only one walking connection allowed, the f
 - `docs/graph_model.md` explains how the graph was built.
 
 The route totals use the dataset’s travel times and exclude waiting time.
+
+
+## Interactive app
+
+Run `python src/app.py` from the project folder. The app uses Tkinter. On Linux, install your distribution’s Tkinter package if it is missing.
+
+Select an origin and destination and click **Recompute route**. Choose Dijkstra for the fastest route, BFS or DFS to show traversal order, or Transfer-limited Dijkstra to set a maximum number of walking connections. To model a disruption, select a directed connection to remove or edit, or select a station to remove. The app recalculates the route and structural highlights after each edit. Use **Reset network** to restore the original data.
